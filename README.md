@@ -86,5 +86,6 @@ These keymaps are set only inside the quests buffer:
 | `q`         | Close the floating window |
 | `<leader>qs` | Close the floating window |
 
-```
-```
+## LICENSE
+
+MIT 
